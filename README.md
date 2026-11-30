@@ -6,7 +6,7 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 [![Workflow Status](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml/badge.svg)](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml) [![Last Commit](https://img.shields.io/github/last-commit/Frigg1337/ctf-event-tracker)](https://github.com/Frigg1337/ctf-event-tracker/commits) [![License](https://img.shields.io/github/license/Frigg1337/ctf-event-tracker)](LICENSE) [![CTFtime Bot](https://img.shields.io/badge/bot-CTFtime%20v3.0-58a6ff)](https://ctftime.org)
 
-`8 upcoming · 124 ditrack · update terakhir 2026-11-30 06:32:09 UTC`
+`8 upcoming · 124 ditrack · update terakhir 2026-11-30 20:52:01 UTC`
 
 </div>
 
@@ -21,19 +21,19 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 | Jadwal | Event | Status | Rating |
 |--------|-------|--------|--------|
-| Selasa · 1 Des | **[BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)**<br>Selasa, 1 Des · 22:14–22:14 WIB · 2d 0h · Jeopardy<br>██████████████████░░ 90% | ![Status](https://img.shields.io/badge/Besok-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Jumat · 4 Des | **[TUCTF 2026](https://tuctf.com/)**<br>Jumat, 4 Des · 17:00–01:00 WIB · 2d 8h · Jeopardy<br>██████████████░░░░░░ 70% | ![Status](https://img.shields.io/badge/Dalam_4_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Jumat · 4 Des | **[x3CTF 2026](https://x3c.tf/)**<br>Jumat, 4 Des · 01:00–01:00 WIB · 2d 0h · Jeopardy<br>██████████████░░░░░░ 68% | ![Status](https://img.shields.io/badge/Dalam_4_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Sabtu · 5 Des | **[bi0sCTF 2026](https://ctf.bi0s.in/)**<br>Sabtu, 5 Des · 12:00–00:00 WIB · 1d 12h · Jeopardy<br>█████████████░░░░░░░ 64% | ![Status](https://img.shields.io/badge/Dalam_5_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-79.51-brightgreen) |
-| Jumat · 11 Des | **[niteCTF 2026](https://nitectf.cryptonitemit.in/)**<br>Jumat, 11 Des · 19:00–19:00 WIB · 2d 0h · Jeopardy<br>████░░░░░░░░░░░░░░░░ 19% | ![Status](https://img.shields.io/badge/Dalam_11_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-59.00-green) |
-| Sabtu · 12 Des | **[OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)**<br>Sabtu, 12 Des · 16:00–00:00 WIB · 8h · Jeopardy<br>███░░░░░░░░░░░░░░░░░ 13% | ![Status](https://img.shields.io/badge/Dalam_12_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Selasa · 1 Des | **[BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)**<br>Selasa, 1 Des · 22:14–22:14 WIB · 2d 0h · Jeopardy<br>███████████████████░ 94% | ![Status](https://img.shields.io/badge/Besok-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Jumat · 4 Des | **[TUCTF 2026](https://tuctf.com/)**<br>Jumat, 4 Des · 17:00–01:00 WIB · 2d 8h · Jeopardy<br>███████████████░░░░░ 74% | ![Status](https://img.shields.io/badge/Dalam_4_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Jumat · 4 Des | **[x3CTF 2026](https://x3c.tf/)**<br>Jumat, 4 Des · 01:00–01:00 WIB · 2d 0h · Jeopardy<br>██████████████░░░░░░ 72% | ![Status](https://img.shields.io/badge/Dalam_4_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Sabtu · 5 Des | **[bi0sCTF 2026](https://ctf.bi0s.in/)**<br>Sabtu, 5 Des · 12:00–00:00 WIB · 1d 12h · Jeopardy<br>██████████████░░░░░░ 69% | ![Status](https://img.shields.io/badge/Dalam_5_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-79.51-brightgreen) |
+| Jumat · 11 Des | **[niteCTF 2026](https://nitectf.cryptonitemit.in/)**<br>Jumat, 11 Des · 19:00–19:00 WIB · 2d 0h · Jeopardy<br>█████░░░░░░░░░░░░░░░ 24% | ![Status](https://img.shields.io/badge/Dalam_11_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-59.00-green) |
+| Sabtu · 12 Des | **[OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)**<br>Sabtu, 12 Des · 16:00–00:00 WIB · 8h · Jeopardy<br>███░░░░░░░░░░░░░░░░░ 17% | ![Status](https://img.shields.io/badge/Dalam_12_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
 
 **Hack quest**
 
 | Jadwal | Event | Status | Rating |
 |--------|-------|--------|--------|
-| Kamis · 3 Des | **[2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)**<br>Kamis, 3 Des · 11:00–11:00 WIB · 3d 0h · Hack quest<br>████████████████░░░░ 79% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Sabtu · 12 Des | **[Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)**<br>Sabtu, 12 Des · 08:00–08:00 WIB · 1d 0h · Hack quest<br>███░░░░░░░░░░░░░░░░░ 15% | ![Status](https://img.shields.io/badge/Dalam_12_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Kamis · 3 Des | **[2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)**<br>Kamis, 3 Des · 11:00–11:00 WIB · 3d 0h · Hack quest<br>█████████████████░░░ 83% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Sabtu · 12 Des | **[Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)**<br>Sabtu, 12 Des · 08:00–08:00 WIB · 1d 0h · Hack quest<br>████░░░░░░░░░░░░░░░░ 20% | ![Status](https://img.shields.io/badge/Dalam_12_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
 </details>
 
 ### Sudah Berakhir (7 Hari Terakhir)
@@ -51,4 +51,4 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 
 ---
-*Last updated: 2026-11-30 06:32:09 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
+*Last updated: 2026-11-30 20:52:01 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
