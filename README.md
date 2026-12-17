@@ -6,7 +6,7 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 [![Workflow Status](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml/badge.svg)](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml) [![Last Commit](https://img.shields.io/github/last-commit/Frigg1337/ctf-event-tracker)](https://github.com/Frigg1337/ctf-event-tracker/commits) [![License](https://img.shields.io/github/license/Frigg1337/ctf-event-tracker)](LICENSE) [![CTFtime Bot](https://img.shields.io/badge/bot-CTFtime%20v3.0-58a6ff)](https://ctftime.org)
 
-`9 upcoming · 137 ditrack · update terakhir 2026-12-16 22:03:15 UTC`
+`9 upcoming · 137 ditrack · update terakhir 2026-12-17 04:50:58 UTC`
 
 </div>
 
@@ -21,15 +21,15 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 | Jadwal | Event | Status | Rating |
 |--------|-------|--------|--------|
-| Kamis · 17 Des | **[BSides Algiers 2026](https://bsides-algiers-2k26.shellmates.club/)**<br>Kamis, 17 Des · 02:00–14:00 WIB · 1d 12h · Jeopardy<br>███████████████████░ 93% | ![Status](https://img.shields.io/badge/Besok-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-22.90-orange) |
-| Jumat · 18 Des | **[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)**<br>Jumat, 18 Des · 21:00–23:00 WIB · 2h · Jeopardy<br>██████████████████░░ 88% | ![Status](https://img.shields.io/badge/Dalam_2_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Sabtu · 19 Des | **[Securinets CTF Finals 2026](https://ctf.securinets.tn/)**<br>Sabtu, 19 Des · 15:00–02:00 WIB · 1d 11h · Jeopardy<br>████████████████░░░░ 82% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Sabtu · 19 Des | **[Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)**<br>Sabtu, 19 Des · 16:00–16:00 WIB · 1d 0h · Jeopardy<br>████████████████░░░░ 82% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Sabtu · 19 Des | **[BackdoorCTF 2026](https://backdoor.infoseciitr.in/)**<br>Sabtu, 19 Des · 19:00–19:00 WIB · 1d 0h · Jeopardy<br>████████████████░░░░ 81% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-77.38-brightgreen) |
-| Minggu · 20 Des | **[Sherlock'd CTF 2026 Qualifiers](https://sherlockdgdg.vercel.app/)**<br>Minggu, 20 Des · 11:30–23:30 WIB · 12h · Jeopardy<br>███████████████░░░░░ 76% | ![Status](https://img.shields.io/badge/Dalam_4_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Sabtu · 26 Des | **[idktheCTF 2026](http://ctf.idktheflag.sh/)**<br>Sabtu, 26 Des · 08:00–11:59 WIB · 2d 3h · Jeopardy<br>███████░░░░░░░░░░░░░ 34% | ![Status](https://img.shields.io/badge/Dalam_10_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
-| Minggu · 27 Des | **[ASIS CTF Finals 2026](https://asisctf.com/)**<br>Minggu, 27 Des · 21:00–21:00 WIB · 1d 0h · Jeopardy<br>█████░░░░░░░░░░░░░░░ 23% | ![Status](https://img.shields.io/badge/Dalam_11_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-99.38-brightgreen) |
-| Minggu · 27 Des | **[pothloe CTF 2026](https://pothloe.cc/)**<br>Minggu, 27 Des · 03:00–03:00 WIB · 2d 0h · Jeopardy<br>████░░░░░░░░░░░░░░░░ 22% | ![Status](https://img.shields.io/badge/Dalam_11_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Kamis · 17 Des | **[BSides Algiers 2026](https://bsides.shellmates.club/)**<br>Kamis, 17 Des · 02:00–14:00 WIB · 1d 12h · Jeopardy<br>███████████████████░ 95% | ![Status](https://img.shields.io/badge/Hari_ini-d73a49) | ![Rating](https://img.shields.io/badge/Rating-22.90-orange) |
+| Jumat · 18 Des | **[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)**<br>Jumat, 18 Des · 21:00–23:00 WIB · 2h · Jeopardy<br>██████████████████░░ 90% | ![Status](https://img.shields.io/badge/Besok-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Sabtu · 19 Des | **[Securinets CTF Finals 2026](https://ctf.securinets.tn/)**<br>Sabtu, 19 Des · 15:00–02:00 WIB · 1d 11h · Jeopardy<br>█████████████████░░░ 84% | ![Status](https://img.shields.io/badge/Dalam_2_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Sabtu · 19 Des | **[Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)**<br>Sabtu, 19 Des · 16:00–16:00 WIB · 1d 0h · Jeopardy<br>█████████████████░░░ 84% | ![Status](https://img.shields.io/badge/Dalam_2_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Sabtu · 19 Des | **[BackdoorCTF 2026](https://backdoor.infoseciitr.in/)**<br>Sabtu, 19 Des · 19:00–19:00 WIB · 1d 0h · Jeopardy<br>█████████████████░░░ 83% | ![Status](https://img.shields.io/badge/Dalam_2_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-77.38-brightgreen) |
+| Minggu · 20 Des | **[Sherlock'd CTF 2026 Qualifiers](https://sherlockdgdg.vercel.app/)**<br>Minggu, 20 Des · 11:30–23:30 WIB · 12h · Jeopardy<br>████████████████░░░░ 78% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Sabtu · 26 Des | **[idktheCTF 2026](http://ctf.idktheflag.sh/)**<br>Sabtu, 26 Des · 08:00–11:59 WIB · 2d 3h · Jeopardy<br>███████░░░░░░░░░░░░░ 36% | ![Status](https://img.shields.io/badge/Dalam_9_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+| Minggu · 27 Des | **[ASIS CTF Finals 2026](https://asisctf.com/)**<br>Minggu, 27 Des · 21:00–21:00 WIB · 1d 0h · Jeopardy<br>█████░░░░░░░░░░░░░░░ 25% | ![Status](https://img.shields.io/badge/Dalam_10_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-99.38-brightgreen) |
+| Minggu · 27 Des | **[pothloe CTF 2026](https://pothloe.cc/)**<br>Minggu, 27 Des · 03:00–03:00 WIB · 2d 0h · Jeopardy<br>█████░░░░░░░░░░░░░░░ 24% | ![Status](https://img.shields.io/badge/Dalam_10_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
 </details>
 
 ### Sudah Berakhir (7 Hari Terakhir)
@@ -46,4 +46,4 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 
 ---
-*Last updated: 2026-12-16 22:03:15 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
+*Last updated: 2026-12-17 04:50:58 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
