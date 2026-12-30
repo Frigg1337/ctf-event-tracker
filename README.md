@@ -6,7 +6,7 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 [![Workflow Status](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml/badge.svg)](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml) [![Last Commit](https://img.shields.io/github/last-commit/Frigg1337/ctf-event-tracker)](https://github.com/Frigg1337/ctf-event-tracker/commits) [![License](https://img.shields.io/github/license/Frigg1337/ctf-event-tracker)](LICENSE) [![CTFtime Bot](https://img.shields.io/badge/bot-CTFtime%20v3.0-58a6ff)](https://ctftime.org)
 
-`4 upcoming · 146 ditrack · update terakhir 2026-12-30 05:11:45 UTC`
+`3 upcoming · 146 ditrack · update terakhir 2026-12-30 13:44:34 UTC`
 
 </div>
 
@@ -15,21 +15,15 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 ### Upcoming (Next 14 Days)
 <details open><summary>Expand / Collapse</summary>
 
-**Format:** Attack-Defense: 1 · Jeopardy: 3
-
-**Attack-Defense**
-
-| Jadwal | Event | Status | Rating |
-|--------|-------|--------|--------|
-| Rabu · 30 Des | **[RedRoom](https://red-room-website.vercel.app/)**<br>Rabu, 30 Des · 20:00–20:00 WIB · 1d 0h · Attack-Defense<br>███████████████████░ 97% | ![Status](https://img.shields.io/badge/Hari_ini-d73a49) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
+**Format:** Jeopardy: 3
 
 **Jeopardy**
 
 | Jadwal | Event | Status | Rating |
 |--------|-------|--------|--------|
-| Sabtu · 2 Jan | **[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)**<br>Sabtu, 2 Jan · 01:00–01:00 WIB · 1d 0h · Jeopardy<br>███████████████░░░░░ 74% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-25.00-orange) |
-| Sabtu · 9 Jan | **[UofTCTF 2027](https://ctf.uoftctf.org/)**<br>Sabtu, 9 Jan · 07:00–07:00 WIB · 2d 0h · Jeopardy<br>██████░░░░░░░░░░░░░░ 30% | ![Status](https://img.shields.io/badge/Dalam_10_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-50.00-green) |
-| Sabtu · 9 Jan | **[New Year CTF 2027](http://ctf-spcs.mf.grsu.by/)**<br>Sabtu, 9 Jan · 16:00–16:00 WIB · 1d 0h · Jeopardy<br>█████░░░░░░░░░░░░░░░ 27% | ![Status](https://img.shields.io/badge/Dalam_10_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-29.68-orange) |
+| Sabtu · 2 Jan | **[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)**<br>Sabtu, 2 Jan · 01:00–01:00 WIB · 1d 0h · Jeopardy<br>███████████████░░░░░ 77% | ![Status](https://img.shields.io/badge/Dalam_3_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-25.00-orange) |
+| Sabtu · 9 Jan | **[UofTCTF 2027](https://ctf.uoftctf.org/)**<br>Sabtu, 9 Jan · 07:00–07:00 WIB · 2d 0h · Jeopardy<br>██████░░░░░░░░░░░░░░ 32% | ![Status](https://img.shields.io/badge/Dalam_10_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-50.00-green) |
+| Sabtu · 9 Jan | **[New Year CTF 2027](http://ctf-spcs.mf.grsu.by/)**<br>Sabtu, 9 Jan · 16:00–16:00 WIB · 1d 0h · Jeopardy<br>██████░░░░░░░░░░░░░░ 29% | ![Status](https://img.shields.io/badge/Dalam_10_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-29.68-orange) |
 </details>
 
 ### Sudah Berakhir (7 Hari Terakhir)
@@ -47,4 +41,4 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 
 ---
-*Last updated: 2026-12-30 05:11:45 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
+*Last updated: 2026-12-30 13:44:34 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
