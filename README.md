@@ -6,7 +6,7 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 [![Workflow Status](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml/badge.svg)](https://github.com/Frigg1337/ctf-event-tracker/actions/workflows/update.yml) [![Last Commit](https://img.shields.io/github/last-commit/Frigg1337/ctf-event-tracker)](https://github.com/Frigg1337/ctf-event-tracker/commits) [![License](https://img.shields.io/github/license/Frigg1337/ctf-event-tracker)](LICENSE) [![CTFtime Bot](https://img.shields.io/badge/bot-CTFtime%20v3.0-58a6ff)](https://ctftime.org)
 
-`3 upcoming · 146 ditrack · update terakhir 2027-01-01 01:13:06 UTC`
+`3 upcoming · 146 ditrack · update terakhir 2027-01-01 09:21:37 UTC`
 
 </div>
 
@@ -21,9 +21,9 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 | Jadwal | Event | Status | Rating |
 |--------|-------|--------|--------|
-| Sabtu · 2 Jan | **[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)**<br>Sabtu, 2 Jan · 01:00–01:00 WIB · 1d 0h · Jeopardy<br>█████████████████░░░ 87% | ![Status](https://img.shields.io/badge/Besok-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-25.00-orange) |
-| Sabtu · 9 Jan | **[UofTCTF 2027](https://ctf.uoftctf.org/)**<br>Sabtu, 9 Jan · 07:00–07:00 WIB · 2d 0h · Jeopardy<br>█████████░░░░░░░░░░░ 43% | ![Status](https://img.shields.io/badge/Dalam_8_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-50.00-green) |
-| Sabtu · 9 Jan | **[New Year CTF 2027](http://ctf-spcs.mf.grsu.by/)**<br>Sabtu, 9 Jan · 16:00–16:00 WIB · 1d 0h · Jeopardy<br>████████░░░░░░░░░░░░ 40% | ![Status](https://img.shields.io/badge/Dalam_8_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-29.68-orange) |
+| Sabtu · 2 Jan | **[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)**<br>Sabtu, 2 Jan · 01:00–01:00 WIB · 1d 0h · Jeopardy<br>██████████████████░░ 90% | ![Status](https://img.shields.io/badge/Besok-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-25.00-orange) |
+| Sabtu · 9 Jan | **[UofTCTF 2027](https://ctf.uoftctf.org/)**<br>Sabtu, 9 Jan · 07:00–07:00 WIB · 2d 0h · Jeopardy<br>█████████░░░░░░░░░░░ 45% | ![Status](https://img.shields.io/badge/Dalam_8_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-50.00-green) |
+| Sabtu · 9 Jan | **[New Year CTF 2027](http://ctf-spcs.mf.grsu.by/)**<br>Sabtu, 9 Jan · 16:00–16:00 WIB · 1d 0h · Jeopardy<br>████████░░░░░░░░░░░░ 42% | ![Status](https://img.shields.io/badge/Dalam_8_hari-58a6ff) | ![Rating](https://img.shields.io/badge/Rating-29.68-orange) |
 </details>
 
 ### Sudah Berakhir (7 Hari Terakhir)
@@ -31,7 +31,6 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 | Jadwal | Event | Status | Rating |
 |--------|-------|--------|--------|
-| Jumat · 25 Des | **[Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)**<br>Jumat, 25 Des · 15:00–05:59 WIB · 2d 14h · Jeopardy<br>████████████████████ 100% | ![Status](https://img.shields.io/badge/Selesai-8b949e) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
 | Jumat · 25 Des | **[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)**<br>Jumat, 25 Des · 20:00–20:00 WIB · 1d 0h · Hack quest<br>████████████████████ 100% | ![Status](https://img.shields.io/badge/Selesai-8b949e) | ![Rating](https://img.shields.io/badge/Rating-Belum_ada-lightgrey) |
 | Sabtu · 26 Des | **[idktheCTF 2026 ($40,000 in prizes!)](http://ctf.idktheflag.sh/)**<br>Sabtu, 26 Des · 08:00–11:59 WIB · 2d 3h · Jeopardy<br>████████████████████ 100% | ![Status](https://img.shields.io/badge/Selesai-8b949e) | ![Rating](https://img.shields.io/badge/Rating-24.77-orange) |
 | Sabtu · 26 Des | **[BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)**<br>Sabtu, 26 Des · 12:00–00:00 WIB · 1d 12h · Jeopardy<br>████████████████████ 100% | ![Status](https://img.shields.io/badge/Selesai-8b949e) | ![Rating](https://img.shields.io/badge/Rating-24.08-orange) |
@@ -43,4 +42,4 @@ Repository ini otomatis mengupdate jadwal CTF dari CTFtime setiap 2 jam.
 
 
 ---
-*Last updated: 2027-01-01 01:13:06 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
+*Last updated: 2027-01-01 09:21:37 UTC — dihasilkan otomatis oleh [ctf-event-tracker](https://github.com/Frigg1337/ctf-event-tracker)*
